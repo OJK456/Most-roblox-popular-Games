@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roblox Game Hub</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2a2a4f);
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ===== WELCOME MENU ===== */
+
+#welcomeMenu {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(20px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 1000;
+    transition: opacity 0.8s ease, visibility 0.8s;
+}
+
+#welcomeMenu h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+#welcomeMenu button {
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 30px;
+    background: #5865F2;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#welcomeMenu button:hover {
+    transform: scale(1.1);
+    background: #4752c4;
+}
+
+/* ===== MAIN CONTENT ===== */
+
+.main {
+    display: none;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.container {
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    margin-top: 30px;
+}
+
+.card {
+    width: 220px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.1);
+    transition: 0.4s ease;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 15px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME MENU -->
+<div id="welcomeMenu">
+    <h1>👋 Welcome to Roblox Hub</h1>
+    <button onclick="enterSite()">Enter Website</button>
+</div>
+
+<!-- MAIN WEBSITE -->
+<div class="main" id="mainContent">
+
+
+
+    <div class="container">
+
+        
+</div>
+
+<script>
+function enterSite() {
+    document.getElementById("welcomeMenu").style.opacity = "0";
+    document.getElementById("welcomeMenu").style.visibility = "hidden";
+    document.getElementById("mainContent").style.display = "block";
+}
+</script>
+
+</body>
+</html>
+
+
+<h1>🔥 Popular Roblox Games</h1>
+
+<h1>More Game Soon....</h1>
+
+<div class="container">
+
+<a class="card" href="https://www.roblox.com/games/2753915549" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-e929d11772d6ceec3f3963ad94a06a6e/512/512/Image/Webp/noFilter" alt="Blox Fruits">
+    <h3>Blox Fruits</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/4924922222" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-d31bccf59cd7739c5ce5ba89c60b5409/512/512/Image/Webp/noFilter" alt="Brookhaven RP">
+    <h3>Brookhaven RP</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/920587237" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-4528bd7c49ee8245229b4f1107893b92/512/512/Image/Webp/noFilter" alt="Adopt Me">
+    <h3>Adopt Me!</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/6516141723" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-463da8865fd237fd47484bbe0b9382e5/512/512/Image/Webp/noFilter" alt="Doors">
+    <h3>DOORS</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/109983668079237/Steal-a-Brainrot" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-7815a8ecccee78ad7ba0f63bf641350f/256/256/Image/Webp/noFilter" alt="Steal a Brainrot">
+    <h3>Steal a Brainrot</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/119987266683883/Survive-LAVA-for-Brainrots" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-240c22b0264d2f5c48482c083e87d3b4/512/512/Image/Webp/noFilter" alt="[💘] Survive LAVA for Brainrots!">
+    <h3>[💘] Survive LAVA for Brainrots!</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/131623223084840/Escape-Tsunami-For-Brainrots" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-007ff8d33187086f367984a4aff880f7/512/512/Image/Webp/noFilter" alt="escape tsunami for brainrots">
+    <h3>escape tsunami for brainrots</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/1962086868" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-659609f494ea412d5ec9087435e820da/512/512/Image/Webp/noFilter" alt="Tower of Hell">
+    <h3>Tower of Hell</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/6872265039" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-81e4ef5f727af9bbdbbfedb454b165f0/512/512/Image/Webp/noFilter" alt="BedWars">
+    <h3>BedWars</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/6284583030" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-9b372a72aedaf771f524c8e9ff40ac27/512/512/Image/Webp/noFilter" alt="Pet Simulator X">
+    <h3>Pet Simulator X</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/286090429" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-2c691f8c1278352cc98e30afef3c3a4e/512/512/Image/Webp/noFilter" alt="Arsenal">
+    <h3>Arsenal</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/RIVALS_GAME_ID" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-a5e3fa1b6e2bbdd143960a429b1b9aac/512/512/Image/Webp/noFilter">
+    <h3>RIVALS</h3>
+</a>
+
+<a class="card" href="https://www.roblox.com/games/GROW_A_GARDEN_ID" target="_blank">
+    <img src="https://tr.rbxcdn.com/180DAY-eec24e84274784fa413c0ab129e39e12/512/512/Image/Webp/noFilter">
+    <h3>Grow a Garden</h3>
+</a>
+
+
+
+
+
+
+</div>
+
+</body>
+</html>
